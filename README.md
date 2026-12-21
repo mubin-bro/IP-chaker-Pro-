@@ -1,6 +1,4 @@
-cd ~/IP-chaker-Pro- || exit 1
 
-cat > README.md <<'EOF'
 <div align="center">
 
 # 🛡️ IP GUARDIAN PRO
